@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#160c18" />
+  <title>a letter, for you</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&family=Kalam:wght@300;400&family=Pinyon+Script&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<svg class="defs" width="0" height="0" aria-hidden="true">
+  <defs>
+    <!-- pressed flower sprig, fine line botanical -->
+    <symbol id="sprig" viewBox="0 0 120 60">
+      <path d="M4 52 Q58 38 116 8" stroke="#7f8f77" stroke-width="1.1" fill="none" stroke-linecap="round"/>
+      <g fill="#8d9c85">
+        <ellipse cx="23.7" cy="37.4" rx="8" ry="2.8" transform="rotate(17 23.7 37.4)"/><ellipse cx="33.6" cy="47.7" rx="8" ry="2.8" transform="rotate(-59 33.6 47.7)"/><ellipse cx="50.6" cy="31" rx="8" ry="2.8" transform="rotate(17 50.6 31)"/><ellipse cx="60.4" cy="41" rx="8" ry="2.8" transform="rotate(-59 60.4 41)"/><ellipse cx="77.5" cy="20.7" rx="8" ry="2.8" transform="rotate(17 77.5 20.7)"/><ellipse cx="87.3" cy="29" rx="8" ry="2.8" transform="rotate(-59 87.3 29)"/>
+      </g>
+      <circle cx="116" cy="8" r="4" fill="#c58d9c"/>
+      <circle cx="109" cy="5" r="2.6" fill="#d9acb6"/>
+      <circle cx="112" cy="14" r="2.2" fill="#d9acb6"/>
+      <circle cx="116" cy="8" r="1.3" fill="#a96478"/>
+    </symbol>
+
+    <symbol id="petal" viewBox="0 0 24 24">
+      <path d="M12 1.5C18.5 6 20 14 12 22.5 4 14 5.5 6 12 1.5Z"/>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- matte gradient atmosphere + film grain -->
+<div class="atmos" aria-hidden="true"><i class="b1"></i><i class="b2"></i><i class="b3"></i><i class="b4"></i></div>
+<div class="grain" aria-hidden="true"></div>
+
+<button id="musicBtn" class="music-btn" aria-label="toggle music">
+  <span class="eq"><i></i><i></i><i></i><i></i></span>
+</button>
+<audio id="bgm" loop preload="auto"></audio>
+
+<main>
+  <!-- ================= 1. the envelope ================= -->
+  <section id="scene-intro" class="scene active">
+    <header class="intro-copy">
+      <p class="eyebrow">a letter, for</p>
+      <h1 class="script-name" data-nick>Bunny</h1>
+      <p class="intro-line" id="introLine">&nbsp;</p>
+    </header>
+
+    <div class="env-stage" id="envStage">
+      <div class="env" id="env" role="button" tabindex="0" aria-label="open the letter">
+        <div class="env-back"></div>
+        <div class="letter" id="letter">
+          <span class="letter-to">to my</span>
+          <span class="letter-name" data-nick>Bunny</span>
+        </div>
+        <div class="env-pocket"></div>
+        <div class="env-flap" id="flap"></div>
+        <svg class="sprig" viewBox="0 0 120 60"><use href="#sprig"/></svg>
+        <div class="seal" id="seal"><span id="sealLetter">B</span></div>
+      </div>
+      <p class="cta">tap to open</p>
+    </div>
+  </section>
+
+  <!-- ================= 2. unfold + book ================= -->
+  <section id="scene-book" class="scene">
+    <div class="unfold" id="unfold" aria-hidden="true">
+      <div class="panel p-top"></div>
+      <div class="panel p-mid"></div>
+      <div class="panel p-bot"></div>
+    </div>
+
+    <div class="book" id="book">
+      <div class="book-head">
+        <span class="counter" id="counter">page 1 of 3</span>
+        <span class="side-tag" id="sideTag"></span>
+      </div>
+      <div class="flip-stage" id="flipStage"></div>
+      <nav class="book-nav">
+        <button class="nav-btn" id="prevBtn" aria-label="previous page"><span class="arr">&larr;</span> back</button>
+        <div class="progress"><i id="progressFill"></i></div>
+        <button class="nav-btn primary" id="nextBtn" aria-label="next page">next <span class="arr">&rarr;</span></button>
+      </nav>
+    </div>
+  </section>
+
+  <!-- ================= 3. the question ================= -->
+  <section id="scene-ask" class="scene">
+    <div class="ask">
+      <p class="eyebrow">one last thing</p>
+      <h1 class="ask-title">So, am I forgiven,<br /><span class="script" data-nick>Bunny</span>?</h1>
+      <p class="ask-sub" id="askSub">take your time. (but also, please)</p>
+      <div class="btns">
+        <button class="yes" id="yesBtn">Yes</button>
+        <button class="no" id="noBtn">No</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 4. after yes ================= -->
+  <section id="scene-final" class="scene">
+    <div class="final">
+      <article class="final-card">
+        <svg class="sprig sprig-final" viewBox="0 0 120 60"><use href="#sprig"/></svg>
+        <p class="eyebrow dark">for you, after the yes</p>
+        <h2>Dear <span data-nick>Bunny</span>,</h2>
+        <div class="final-body" id="finalBody"></div>
+        <p class="sign-off" id="signOff"></p>
+      </article>
+      <a class="wa-btn" id="waBtn" target="_blank" rel="noopener" hidden>tell him you said yes</a>
+    </div>
+  </section>
+</main>
+
+<div id="petals" aria-hidden="true"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/page-flip@2.0.7/dist/js/page-flip.browser.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
