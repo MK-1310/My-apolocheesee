@@ -115,7 +115,7 @@ Be Happyy Alwaysss!!!!! Abse aisa kuch ni bolunga pakka think og 100 times befor
   finalNote: `Reallyyyy Thank youuu bunnyy Maaf krdiyaa..... agli baar se ni hoga My words to you and pleaseee Maar peet krlo na silent treatment toh Jaan nikaalta hai sidhe 🥹
 
 Chalo ni hoga firse yeh I will assure ek baari aur trsut krliye plisss. You are so sweeett!!!!!✨ `,
-  finalSignOff: "yours, always",
+  finalSignOff: "Always Greatfull!!!",
 
   ntfyTopic: "",
   whatsappNumber: "",
