@@ -112,9 +112,9 @@ Be Happyy Alwaysss!!!!! Abse aisa kuch ni bolunga pakka think og 100 times befor
     "just one little tap."
   ],
 
-  finalNote: `This is where your final note goes. Replace this text with whatever you want her to read after she says yes.
+  finalNote: `Reallyyyy Thank youuu bunnyy Maaf krdiyaa..... agli baar se ni hoga My words to you and pleaseee Maar peet krlo na silent treatment toh Jaan nikaalta hai sidhe 🥹
 
-Write as many paragraphs as you like, the card scrolls.`,
+Chalo ni hoga firse yeh I will assure ek baari aur trsut krliye plisss. You are so sweeett!!!!!✨ `,
   finalSignOff: "yours, always",
 
   ntfyTopic: "",
